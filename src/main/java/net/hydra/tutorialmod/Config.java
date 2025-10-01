@@ -1,4 +1,4 @@
-package net.Hydra.tutorialmod;
+package net.hydra.tutorialmod;
 
 import java.util.List;
 
