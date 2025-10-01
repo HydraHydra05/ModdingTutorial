@@ -1,5 +1,6 @@
 package net.hydra.tutorialmod;
 
+import net.hydra.tutorialmod.block.ModBlocks;
 import net.hydra.tutorialmod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -40,6 +41,7 @@ public class TutorialMod {
         NeoForge.EVENT_BUS.register(this);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -58,6 +60,13 @@ public class TutorialMod {
             event.accept(ModItems.SULFIDE);
             event.accept(ModItems.RAW_SULFIDE);
         }
+
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.SULFIDE_ORE);
+            event.accept(ModBlocks.SULFIDE_BLOCK);
+            event.accept(ModBlocks.RAW_SULFIDE_BLOCK);
+        }
+
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

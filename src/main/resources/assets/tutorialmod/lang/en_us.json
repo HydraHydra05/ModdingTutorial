@@ -1,5 +1,10 @@
 {
   "itemGroup.examplemod": "Example Mod Tab",
-  "item.tutorialmod.sulfide": "Sulfide",
-  "item.tutorialmod.raw_sulfide": "Raw Sulfide"
+
+  "item.tutorialmod.sulfide": "Sulfide Chunk",
+  "item.tutorialmod.raw_sulfide": "Raw Sulfide",
+
+  "block.tutorialmod.sulfide_block": "Sulfide Block",
+  "block.tutorialmod.sulfide_ore": "Sulfide Ore",
+  "block.tutorialmod.raw_sulfide_block": "Raw Sulfide Block"
 }
