@@ -38,6 +38,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.RAW_SULFIDE_BLOCK);
                         output.accept(ModBlocks.SULFIDE_ORE);
                         output.accept(ModBlocks.MOLTIDE_ORE);
+                        output.accept(ModBlocks.RAW_MOLTIDE_BLOCK);
+                        output.accept(ModBlocks.MAGIC_BLOCK);
                     }).build());
 
 

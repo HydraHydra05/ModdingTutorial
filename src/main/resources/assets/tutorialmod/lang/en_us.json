@@ -15,6 +15,9 @@
   "block.tutorialmod.sulfide_ore": "Sulfide Ore",
   "block.tutorialmod.moltide_ore": "Moltide Ore",
   "block.tutorialmod.raw_sulfide_block": "Raw Sulfide Block",
+  "block.tutorialmod.raw_moltide_block": "Raw Moltide Block",
+
+  "block.tutorialmod.magic_block": "Magic Block",
 
   "creativetab.tutorialmod.sulfide_items": "Sulfide Items",
   "creativetab.tutorialmod.sulfide_blocks": "Sulfide Blocks"

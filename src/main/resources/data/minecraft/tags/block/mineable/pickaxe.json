@@ -5,6 +5,8 @@
     "tutorialmod:sulfide_ore",
     "tutorialmod:raw_sulfide_block",
     "tutorialmod:moltide_block",
-    "tutorialmod:moltide_ore"
+    "tutorialmod:moltide_ore",
+    "tutorialmod:raw_moltide_block",
+    "tutorialmod:magic_block"
   ]
 }
