@@ -22,12 +22,20 @@ public class ModBlocks {
     public static final DeferredBlock<Block> SULFIDE_BLOCK = registerBlock("sulfide_block",
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+    public static final DeferredBlock<Block> MOLTIDE_BLOCK = registerBlock("moltide_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(4f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER).
+                    lightLevel(state -> 13)));
     public static final DeferredBlock<Block> RAW_SULFIDE_BLOCK = registerBlock("raw_sulfide_block",
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.CORAL_BLOCK)));
     public static final DeferredBlock<Block> SULFIDE_ORE = registerBlock("sulfide_ore",
-            () -> new DropExperienceBlock(UniformInt.of(2, 4),
+            () -> new DropExperienceBlock(UniformInt.of(6, 8),
                     BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().sound(SoundType.DRIPSTONE_BLOCK)));
+    public static final DeferredBlock<Block> MOLTIDE_ORE = registerBlock("moltide_ore",
+            () -> new DropExperienceBlock(UniformInt.of(8, 10),
+                    BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().
+                            sound(SoundType.NETHER_GOLD_ORE).lightLevel(state -> 10)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

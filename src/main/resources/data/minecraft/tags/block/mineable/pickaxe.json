@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tutorialmod:sulfide_block",
+    "tutorialmod:sulfide_ore",
+    "tutorialmod:raw_sulfide_block",
+    "tutorialmod:moltide_block",
+    "tutorialmod:moltide_ore"
+  ]
+}

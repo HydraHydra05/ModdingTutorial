@@ -1,6 +1,7 @@
 package net.hydra.tutorialmod;
 
 import net.hydra.tutorialmod.block.ModBlocks;
+import net.hydra.tutorialmod.item.ModCreativeModeTabs;
 import net.hydra.tutorialmod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -40,6 +41,8 @@ public class TutorialMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
 
@@ -57,14 +60,9 @@ public class TutorialMod {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.SULFIDE);
-            event.accept(ModItems.RAW_SULFIDE);
         }
 
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(ModBlocks.SULFIDE_ORE);
-            event.accept(ModBlocks.SULFIDE_BLOCK);
-            event.accept(ModBlocks.RAW_SULFIDE_BLOCK);
         }
 
     }

@@ -2,9 +2,20 @@
   "itemGroup.examplemod": "Example Mod Tab",
 
   "item.tutorialmod.sulfide": "Sulfide Chunk",
+  "item.tutorialmod.moltide": "Moltide Chunk",
   "item.tutorialmod.raw_sulfide": "Raw Sulfide",
+  "item.tutorialmod.raw_moltide": "Raw Moltide",
+
+  "item.tutorialmod.chisel": "Chisel",
+
+  "item.tutorialmod.iron_rod": "Iron Rod",
 
   "block.tutorialmod.sulfide_block": "Sulfide Block",
+  "block.tutorialmod.moltide_block": "Moltide Block",
   "block.tutorialmod.sulfide_ore": "Sulfide Ore",
-  "block.tutorialmod.raw_sulfide_block": "Raw Sulfide Block"
+  "block.tutorialmod.moltide_ore": "Moltide Ore",
+  "block.tutorialmod.raw_sulfide_block": "Raw Sulfide Block",
+
+  "creativetab.tutorialmod.sulfide_items": "Sulfide Items",
+  "creativetab.tutorialmod.sulfide_blocks": "Sulfide Blocks"
 }
