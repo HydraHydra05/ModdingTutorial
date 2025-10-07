@@ -10,12 +10,18 @@
 
   "item.tutorialmod.iron_rod": "Iron Rod",
 
+  "item.tutorialmod.cherry": "Cherry",
+  "item.tutorialmod.cherry_juice": "Cherry Juice",
+
+  "item.tutorialmod.charged_coal": "Charged Coal",
+
   "block.tutorialmod.sulfide_block": "Sulfide Block",
   "block.tutorialmod.moltide_block": "Moltide Block",
   "block.tutorialmod.sulfide_ore": "Sulfide Ore",
   "block.tutorialmod.moltide_ore": "Moltide Ore",
   "block.tutorialmod.raw_sulfide_block": "Raw Sulfide Block",
   "block.tutorialmod.raw_moltide_block": "Raw Moltide Block",
+  "block.tutorialmod.charged_coal_block": "Charged Coal Block",
 
   "block.tutorialmod.magic_block": "Magic Block",
 

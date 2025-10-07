@@ -1,0 +1,7 @@
+{
+  "values": {
+    "tutorialmod:charged_coal_block": {
+      "burn_time": 500000
+    }
+  }
+}

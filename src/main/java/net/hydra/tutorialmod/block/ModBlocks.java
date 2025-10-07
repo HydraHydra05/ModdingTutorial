@@ -26,23 +26,28 @@ public class ModBlocks {
     public static final DeferredBlock<Block> MOLTIDE_BLOCK = registerBlock("moltide_block",
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST_CLUSTER).
-                    lightLevel(state -> 13)));
+                    lightLevel(state -> 20)));
     public static final DeferredBlock<Block> RAW_SULFIDE_BLOCK = registerBlock("raw_sulfide_block",
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(4f).requiresCorrectToolForDrops().sound(SoundType.CORAL_BLOCK)));
     public static final DeferredBlock<Block> RAW_MOLTIDE_BLOCK = registerBlock("raw_moltide_block",
             () -> new Block(BlockBehaviour.Properties.of()
-                    .strength(4f).requiresCorrectToolForDrops().sound(SoundType.NETHER_BRICKS)));
+                    .strength(4f).requiresCorrectToolForDrops().sound(SoundType.NETHER_BRICKS)
+                    .lightLevel(state -> 10)));
     public static final DeferredBlock<Block> SULFIDE_ORE = registerBlock("sulfide_ore",
             () -> new DropExperienceBlock(UniformInt.of(6, 8),
                     BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().sound(SoundType.DRIPSTONE_BLOCK)));
     public static final DeferredBlock<Block> MOLTIDE_ORE = registerBlock("moltide_ore",
             () -> new DropExperienceBlock(UniformInt.of(8, 10),
                     BlockBehaviour.Properties.of().strength(4f).requiresCorrectToolForDrops().
-                            sound(SoundType.NETHER_GOLD_ORE).lightLevel(state -> 10)));
+                            sound(SoundType.NETHER_GOLD_ORE).lightLevel(state -> 8)));
     public static final DeferredBlock<Block> MAGIC_BLOCK = registerBlock("magic_block",
             () -> new MagicBlock(BlockBehaviour.Properties.of()
                     .strength(3f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+    public static final DeferredBlock<Block> CHARGED_COAL_BLOCK = registerBlock("charged_coal_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(4f).requiresCorrectToolForDrops().sound(SoundType.CORAL_BLOCK)
+                    .lightLevel(state -> 9)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

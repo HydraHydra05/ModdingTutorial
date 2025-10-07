@@ -26,6 +26,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RAW_MOLTIDE);
                         output.accept(ModItems.CHISEL);
                         output.accept(ModItems.IRON_ROD);
+                        output.accept(ModItems.CHERRY);
+                        output.accept(ModItems.CHERRY_JUICE);
+                        output.accept(ModItems.CHARGED_COAL);
                     }).build());
 
     public static final Supplier<CreativeModeTab> SULFIDE_BLOCKS_TAB = CREATIVE_MODE_TAB.register("sulfide_blocks_tab",
@@ -40,6 +43,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MOLTIDE_ORE);
                         output.accept(ModBlocks.RAW_MOLTIDE_BLOCK);
                         output.accept(ModBlocks.MAGIC_BLOCK);
+                        output.accept(ModBlocks.CHARGED_COAL_BLOCK);
                     }).build());
 
 

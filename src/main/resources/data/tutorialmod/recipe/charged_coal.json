@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "tutorialmod:moltide"},
+    {"item": "minecraft:coal"}
+  ],
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:charged_coal"
+  }
+}

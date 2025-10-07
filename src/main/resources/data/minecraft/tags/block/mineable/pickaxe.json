@@ -7,6 +7,7 @@
     "tutorialmod:moltide_block",
     "tutorialmod:moltide_ore",
     "tutorialmod:raw_moltide_block",
-    "tutorialmod:magic_block"
+    "tutorialmod:magic_block",
+    "tutorialmod:charged_coal_block"
   ]
 }
